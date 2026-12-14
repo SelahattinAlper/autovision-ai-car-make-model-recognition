@@ -1,0 +1,16 @@
+{
+  "test_size": 1953,
+  "num_classes": 98,
+  "accuracy_tta": 98.57,
+  "accuracy_no_tta": 98.46,
+  "top5_accuracy": 99.54,
+  "macro_precision": 98.66,
+  "macro_recall": 98.56,
+  "macro_f1": 98.57,
+  "weighted_f1": 98.57,
+  "best_val_acc": 98.67,
+  "training_minutes": 116.3,
+  "num_errors": 28,
+  "brand_accuracy": 99.64,
+  "same_brand_error_share": 75.0
+}
