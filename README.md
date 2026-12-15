@@ -1,4 +1,4 @@
-# 🚗 AutoVision AI — Araç Marka ve Model Tanıma
+# AutoVision AI — Araç Marka ve Model Tanıma
 
 Kendi topladığımız **98 sınıflı** araç veri seti üzerinde *fine-grained* görüntü sınıflandırma.
 Proje üç parçadan oluşur:
@@ -11,7 +11,7 @@ Proje üç parçadan oluşur:
 
 ---
 
-## 📊 Sonuçlar
+## Sonuçlar
 
 Test seti: **1.953 fotoğraf, 98 sınıf**. Dört model aynı veri bölmesi ve aynı eğitim koduyla eğitildi.
 
@@ -48,7 +48,7 @@ Her modelin ayrıntılı sonuçları kendi çıktı klasöründe:
 
 ---
 
-## 🗂️ Veri Seti
+## Veri Seti
 
 | | |
 |---|---|
@@ -59,7 +59,7 @@ Her modelin ayrıntılı sonuçları kendi çıktı klasöründe:
 
 ---
 
-## 🔍 Veri Toplama Hattı (`image_collector.py`)
+## Veri Toplama Hattı (`image_collector.py`)
 
 Google, Bing ve DuckDuckGo'da **API anahtarı olmadan** paralel arama yapılır. Adaylar ucuzdan pahalıya sıralanmış 5 aşamadan geçer:
 
@@ -73,7 +73,7 @@ Kare kırpma, aracın en/boy oranını bozmaz. Aynı kırpma fonksiyonu tahmin s
 
 ---
 
-## 🧠 Model ve Eğitim (`predict.py`)
+## Model ve Eğitim (`predict.py`)
 
 ImageNet üzerinde önceden eğitilmiş `timm` modelleri fine-tune edilir. Varsayılan model `convnext_small.fb_in22k_ft_in1k_384`.
 
@@ -92,7 +92,7 @@ ImageNet üzerinde önceden eğitilmiş `timm` modelleri fine-tune edilir. Varsa
 
 ---
 
-## 📦 Kurulum
+## Kurulum
 
 Python 3.10 veya üstü önerilir.
 
@@ -128,7 +128,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 Kullanım
+## Kullanım
 
 ### 1. Veri setini topla
 
@@ -233,7 +233,7 @@ Uygulama, `cikti_convnext`, `cikti_vit`, `cikti_resnet50` ve `cikti_mobilenetv3`
 
 ---
 
-## 📁 Repo Yapısı
+## Repo Yapısı
 
 ```text
 autovision-ai-car-make-model-recognition/
@@ -249,7 +249,7 @@ autovision-ai-car-make-model-recognition/
 
 ---
 
-## ⚠️ Sınırlılıklar
+## Sınırlılıklar
 
 - **Veri sızıntısı riski:** Kopya temizliği aynı fotoğrafı yakalar, ama aynı ilandaki aynı aracın farklı açılardan çekilmiş fotoğraflarını yakalamaz. Bu fotoğraflar train ve test setlerine dağılmış olabilir, bu yüzden test doğruluğu gerçek dünyaya göre biraz iyimser olabilir.
 - **Model kimliği otomatik doğrulanmıyor:** CLIP sadece temiz bir dış görünüm fotoğrafı olup olmadığını kontrol ediyor. Hangi model olduğunu kontrol etmiyor, bu yüzden bazı etiket hataları veri setine girdi.
@@ -258,7 +258,7 @@ autovision-ai-car-make-model-recognition/
 
 ---
 
-## 👥 Ekip
+## Ekip
 
 | İsim | Görev |
 |---|---|
@@ -268,6 +268,6 @@ autovision-ai-car-make-model-recognition/
 
 ---
 
-## 📄 Not
+## Not
 
 Toplanan görseller internetten gelir ve telif hakları sahiplerine aittir. Bu proje eğitim ve araştırma amaçlıdır. Toplanan görselleri yeniden dağıtmadan önce kullanım koşullarını kontrol et.
