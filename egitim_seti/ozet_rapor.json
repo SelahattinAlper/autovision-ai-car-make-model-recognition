@@ -1,0 +1,67 @@
+{
+  "toplam_sinif": 9,
+  "goruntu_boyutu": "384x384",
+  "bolme_oranlari": {
+    "train": 0.75,
+    "val": 0.15,
+    "test": 0.1
+  },
+  "siniflar": {
+    "2019_ssangyong_musso": {
+      "toplam_temiz": 22,
+      "train": 17,
+      "val": 3,
+      "test": 2,
+      "elenen_aykiri": 2
+    },
+    "2022_ssangyong_musso": {
+      "toplam_temiz": 23,
+      "train": 18,
+      "val": 3,
+      "test": 2,
+      "elenen_aykiri": 1
+    },
+    "2023_chery_tiggo_8_pro": {
+      "toplam_temiz": 36,
+      "train": 27,
+      "val": 5,
+      "test": 4,
+      "elenen_aykiri": 3
+    },
+    "2023_togg_t10x": {
+      "toplam_temiz": 15,
+      "train": 11,
+      "val": 2,
+      "test": 2,
+      "elenen_aykiri": 2
+    },
+    "2024_ssangyong_musso": {
+      "toplam_temiz": 42,
+      "train": 32,
+      "val": 6,
+      "test": 4,
+      "elenen_aykiri": 3
+    },
+    "2024_togg_t10x": {
+      "toplam_temiz": 23,
+      "train": 18,
+      "val": 3,
+      "test": 2,
+      "elenen_aykiri": 2
+    },
+    "2025_chery_tiggo_8_pro": {
+      "toplam_temiz": 23,
+      "train": 18,
+      "val": 3,
+      "test": 2,
+      "elenen_aykiri": 1
+    },
+    "2025_togg_t10x": {
+      "toplam_temiz": 42,
+      "train": 32,
+      "val": 6,
+      "test": 4,
+      "elenen_aykiri": 4
+    }
+  }
+}
